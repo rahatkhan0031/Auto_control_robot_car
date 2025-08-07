@@ -30,6 +30,7 @@ The servo motor rotates the ultrasonic sensor to scan the surroundings.
 ---
 
 ## 📷 Circuit Diagram
+![Circuit Diagram](PIC_Arduino_RC_car.PNG.jpg)
 
 
 ---
